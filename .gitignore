@@ -1,0 +1,16 @@
+# Standard Python ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+.env
+.venv
+venv/
+ENV/
+.vscode/
+
+# Ignore specific files/folders
+test_storage/
+database_storage/

@@ -1,0 +1,30 @@
+mini_accounting_system/
+│
+├── database_storage/
+|
+├── database/
+│   ├── create_tables.py
+│   └── connection.py
+│
+├── models/
+│   ├── tercero.py
+|   ├── cuenta.py
+|   ├── asiento_contable.py
+│   ├── factura.py
+|   ├── categoria_transaccion.py
+│   └── retencion.py
+│
+├── repositories/
+│   ├── tercero_repository.py
+│   ├── cuenta_repository.py
+│   ├── factura_repository.py
+│   ├── asiento_contable_repository.py
+|   ├── categoria_transaccion_repository.py
+│   └── retencion_repository.py
+│
+├── services/
+│   └── (empty for now)
+│
+├── test_db_logic.py
+├── init_test_db.py  # to init the test, make sure to change the filepath in get_connection() to point to test_storage/
+└── main.py
